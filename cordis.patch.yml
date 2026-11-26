@@ -1,0 +1,5 @@
+# DSH「一键重启」
+# 这一行同时激活「宿主半边」（路由 /dsh-restart）和 package.json 里 dsh.client 声明的网页半边。
+- insert:
+    - id: dsh-restart
+      name: 'dsh-restart'
